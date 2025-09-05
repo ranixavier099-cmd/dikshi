@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Developer Portfolio</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: white;
+    }
+
+    .hero {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* Left Side */
+    .hero-left {
+      flex: 1;
+      background: #3b1ef0; /* purple */
+      padding: 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #d5ff00; /* neon green */
+      margin-bottom: 40px;
+    }
+
+    .hero-left h1 {
+      font-size: 50px;
+      font-weight: bold;
+      color: #d5ff00;
+      line-height: 1.2;
+    }
+
+    .hero-left p {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #ddd;
+      max-width: 450px;
+    }
+
+    .features {
+      display: flex;
+      margin-top: 60px;
+      gap: 40px;
+      font-size: 14px;
+      color: #bbb;
+    }
+
+    /* Right Side */
+    .hero-right {
+      flex: 1;
+      background: #d5ff00; /* neon green */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-right img {
+      width: 320px;
+      border-radius: 4px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Decorative elements */
+    .decor {
+      position: absolute;
+      width: 340px;
+      height: 340px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 1;
+    }
+
+    /* Responsive */
+    @media(max-width: 900px) {
+      .hero {
+        flex-direction: column;
+      }
+      .hero-left, .hero-right {
+        flex: unset;
+        width: 100%;
+        text-align: center;
+        padding: 40px;
+      }
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <!-- Left -->
+    <div class="hero-left">
+      <div class="logo">X.Antony Dikshitha</div>
+      <h1>Frontend <br> Developer.</h1>
+      <p>I AM STUDYING IN PERI COLLEGE UNDER THE DEPARTMENT OF BSC(COMPUTER SCIENCE WITH DATA SCIENCE).</p>
+
+      <div class="features">
+        <p>Highly skilled at progressive enhancement, design systems & UI Engineering.</p>
+        <p>Over a decade of experience building products for clients across several countries.</p>
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div class="hero-right">
+      <div class="decor"></div>
+      <img src="C:\Users\pc\Downloads\WhatsApp Image 2025-09-05 at 1.30.22 AM.jpeg" alt="Profile" height="390px" width="390px">
+    </div>
+  </section>
+</body>
+</html>
